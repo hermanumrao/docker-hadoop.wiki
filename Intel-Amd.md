@@ -34,8 +34,12 @@ and choose color you can put whatever you want
 Now you can quit the shell
 To restart this use the following commands:
 Windows:
-```docker start ANYNAME
-docker exec -it ANYNAME bash```
+```
+docker start ANYNAME
+docker exec -it ANYNAME bash
+```
 Linux:
-```sudo docker start ANYNAME
-sudo docker exec -it ANYNAME bash```
+```
+sudo docker start ANYNAME
+sudo docker exec -it ANYNAME bash
+```
