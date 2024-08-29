@@ -33,6 +33,7 @@ Linux users please add sudo to the above command:
 and choose color you can put whatever you want
 Now you can quit the shell
 To restart this use the following commands:
+
 Windows:
 ```
 docker start ANYNAME
